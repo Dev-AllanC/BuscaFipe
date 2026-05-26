@@ -52,10 +52,10 @@ Parallelum FIPE API
 
 ```bash
 📁 consulta-fipe
+ ├── README.md
  ├── index.html
  ├── style.css
- ├── script.js
- └── README.md
+ └── script.js
 ```
 
 ---
